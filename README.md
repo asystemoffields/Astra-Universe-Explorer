@@ -8,7 +8,8 @@ Download this repository, then open `index.html` in a modern browser. No build, 
 
 - **J** opens guided expeditions. Try **Into the Deep Field**.
 - **P** toggles cinema mode for capturing a clean view.
-- **B** bookmarks the current camera view.
+- **B** bookmarks the current camera view. Free-Flight bookmarks preserve
+  your position and direction and reopen at rest. Older bookmarks open in Orbit.
 - Try **Fast** rendering if dense scenes are slow on your device.
 
 Bookmarks and flight history are stored locally in the browser. The cosmic web and object geometry are illustrative reconstructions, not a calibrated astronomical survey.
